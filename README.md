@@ -49,3 +49,7 @@ The popup shows your version and tells you when a newer one is out. Run `git pul
 ## License
 
 [MIT](LICENSE)
+
+---
+
+Made by [@dreamiurg](https://dreamiurg.net) in Seattle. If this saved you some time, you can [buy me a coffee](https://ko-fi.com/dreamiurg).
